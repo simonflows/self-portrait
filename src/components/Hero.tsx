@@ -30,13 +30,13 @@ export function Hero({ ecoMode, onStartDossier, onJumpToPsychology }: HeroProps)
 
           <TechText text="СЕМЁН МЕЛЬНИКОВ" ecoMode={ecoMode} />
 
-          <div className="mt-8 flex flex-col justify-between gap-6 border-t border-[var(--border)] pt-7 lg:flex-row lg:items-end">
-            <p className="max-w-2xl text-xl leading-snug font-medium text-[var(--ink)] sm:text-3xl">
+          <div className="mt-8 flex flex-col gap-6 border-t border-[var(--border)] pt-7">
+            <p className="max-w-4xl text-xl leading-snug font-medium text-[var(--ink)] sm:text-3xl">
               Личность в системе координат мира: цифровой дизайн, музыкальный продакшн, инженерия и структурная психология.
             </p>
 
             {/* Clean single-row aligned action bar */}
-            <div className="flex shrink-0 flex-wrap items-center gap-3">
+            <div className="flex flex-wrap items-center gap-3">
               <ActionButton text="Открыть досье" onClick={onStartDossier} />
 
               <button
